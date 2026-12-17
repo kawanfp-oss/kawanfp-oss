@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou Kawan F.P 👋
 
-<!--
-**kawanfp-oss/kawanfp-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou iniciante em programação e estou aprendendo a construir meus primeiros projetos.
 
-Here are some ideas to get you started:
+## 🌱 O que estou aprendendo
+- Lógica de programação
+- Git e GitHub
+- HTML, CSS e JavaScript
+- Fundamentos de front-end
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Meu objetivo
+Aprender front-end e construir projetos práticos.
+
+## 📌 Meus projetos
+Ainda estou começando, mas em breve vou publicar meus primeiros projetos aqui.
+
+## 📫 Como me encontrar
+- GitHub: https://github.com/kawanfp-oss
